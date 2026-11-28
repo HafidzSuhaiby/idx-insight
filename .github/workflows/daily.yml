@@ -60,7 +60,8 @@ jobs:
             echo "Tidak ada perubahan data."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "data: perbarui keluaran pipeline $(date -u +%Y-%m-%d)"
+            TGL=$(python -c "import json;print(json.load(open('web/public/data/meta.json'))['as_of'])")
+            git commit -m "data: perbarui keluaran pipeline $TGL"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
