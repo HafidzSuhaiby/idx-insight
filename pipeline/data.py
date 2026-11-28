@@ -124,7 +124,10 @@ def info(code: str, tries: int = 2) -> dict:
 
 
 def _num(v):
-    return float(v) if isinstance(v, (int, float)) and not (isinstance(v, float) and np.isnan(v)) else None
+    """Angka dari Yahoo bisa bertipe numpy (np.int64 bukan subclass int) — terima semuanya."""
+    if isinstance(v, (int, float, np.integer, np.floating)) and not np.isnan(float(v)):
+        return float(v)
+    return None
 
 
 def dividend_yield(code: str, close: float) -> float | None:

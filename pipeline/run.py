@@ -349,7 +349,10 @@ def main(argv=None) -> int:
         dump(OUT / "signals" / "latest.json", latest)
 
         hist_path = OUT / "signals" / "history.jsonl"
-        if not hist_path.exists() or last_date not in hist_path.read_text(encoding="utf-8")[-4000:]:
+        # Dedupe berdasarkan tanggal pada baris terakhir (bukan potongan teks 4000 karakter,
+        # yang bisa salah kalau satu entri lebih panjang dari itu).
+        prev = hist_path.read_text(encoding="utf-8").strip().splitlines()[-1:] if hist_path.exists() else []
+        if not prev or json.loads(prev[0]).get("date") != last_date:
             with hist_path.open("a", encoding="utf-8") as fh:
                 fh.write(json.dumps({"date": last_date, "params_version": params_version,
                                      "regime": reg["state"], "items": latest_items},
