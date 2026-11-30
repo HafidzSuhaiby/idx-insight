@@ -1,1 +1,1 @@
-{"date":"2026-11-27","params_version":"v1.0.0","regime":{"state":"Risk-off","note":"IHSG di bawah EMA50, EMA50 di bawah EMA200","close":5338.45703125,"ema50":5503.774973639817,"ema200":6350.508430552345},"items":[],"n_buy":0,"n_hold":36,"n_avoid":9}
+{"date":"2026-11-27","params_version":"v1.0.0","regime":{"state":"Risk-off","note":"IHSG di bawah EMA50, EMA50 di bawah EMA200","close":5338.45703125,"ema50":5503.774973639817,"ema200":6350.507969136036},"items":[],"n_buy":0,"n_hold":40,"n_avoid":5}
