@@ -269,4 +269,4 @@
 {"date":"2026-12-14","equity":18846115.3,"cash":18846115.3,"n_positions":0,"ihsg":5170.5009765625,"phase":"replay","ihsg_norm":62.48,"equity_norm":94.23}
 {"date":"2026-12-15","equity":18846115.3,"cash":18846115.3,"n_positions":0,"ihsg":5120.5029296875,"phase":"replay","ihsg_norm":61.88,"equity_norm":94.23}
 {"date":"2026-12-16","equity":18846115.3,"cash":18846115.3,"n_positions":0,"ihsg":5076.0048828125,"phase":"replay","ihsg_norm":61.34,"equity_norm":94.23}
-{"date":"2026-12-17","equity":18846115.3,"cash":18846115.3,"n_positions":0,"ihsg":5067.19580078125,"phase":"live","ihsg_norm":61.23,"equity_norm":94.23}
+{"date":"2026-12-17","equity":18846115.3,"cash":18846115.3,"n_positions":0,"ihsg":5061.28076171875,"phase":"live","ihsg_norm":61.16,"equity_norm":94.23}
