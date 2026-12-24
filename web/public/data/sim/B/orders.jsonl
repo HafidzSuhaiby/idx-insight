@@ -48,8 +48,8 @@
 {"code":"MEDC","side":"beli","status":"terisi","date":"2026-01-09","lots":20,"price":1450.0,"cost":2900000.0,"fee":4350.0,"stop":1215.0,"target":1712.14,"score":74.6,"params_version":"v1.0.0"}
 {"code":"PTBA","side":"beli","status":"direncanakan","date":"2026-01-09","for_date":"2026-01-12","lots":12,"stop":2240.0,"target":2690.0,"score":71.27,"params_version":"v1.0.0"}
 {"code":"PTBA","side":"beli","status":"terisi","date":"2026-01-12","lots":12,"price":2400.0,"cost":2880000.0,"fee":4320.0,"stop":2240.0,"target":2690.0,"score":71.27,"params_version":"v1.0.0"}
-{"code":"AADI","side":"beli","status":"direncanakan","date":"2026-01-13","for_date":"2026-01-14","lots":4,"stop":6950.0,"target":8450.0,"score":70.66,"params_version":"v1.0.0"}
-{"code":"AADI","side":"beli","status":"terisi","date":"2026-01-14","lots":3,"price":7550.0,"cost":2265000.0,"fee":3397.5,"stop":6950.0,"target":8450.0,"score":70.66,"params_version":"v1.0.0"}
+{"code":"AADI","side":"beli","status":"direncanakan","date":"2026-01-13","for_date":"2026-01-14","lots":4,"stop":6950.0,"target":8450.0,"score":70.67,"params_version":"v1.0.0"}
+{"code":"AADI","side":"beli","status":"terisi","date":"2026-01-14","lots":3,"price":7550.0,"cost":2265000.0,"fee":3397.5,"stop":6950.0,"target":8450.0,"score":70.67,"params_version":"v1.0.0"}
 {"code":"PGAS","side":"beli","status":"direncanakan","date":"2026-01-14","for_date":"2026-01-15","lots":14,"stop":1850.0,"target":2304.22,"score":85.49,"params_version":"v1.0.0"}
 {"code":"PGAS","side":"beli","status":"terisi","date":"2026-01-15","lots":14,"price":2030.0,"cost":2842000.0,"fee":4263.0,"stop":1850.0,"target":2304.22,"score":85.49,"params_version":"v1.0.0"}
 {"code":"BMRI","side":"beli","status":"direncanakan","date":"2026-01-15","for_date":"2026-01-19","lots":5,"stop":4695.15,"target":5579.7,"score":76.5,"params_version":"v1.0.0"}
