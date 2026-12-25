@@ -1,8 +1,8 @@
 {"code":"AADI","side":"beli","status":"direncanakan","date":"2025-11-03","for_date":"2025-11-04","lots":3,"stop":7683.27,"target":9608.45,"score":77.14,"params_version":"v1.0.0"}
-{"code":"ADRO","side":"beli","status":"direncanakan","date":"2025-11-03","for_date":"2025-11-04","lots":13,"stop":1650.0,"target":2496.81,"score":74.23,"params_version":"v1.0.0"}
+{"code":"ADRO","side":"beli","status":"direncanakan","date":"2025-11-03","for_date":"2025-11-04","lots":13,"stop":1650.0,"target":2496.81,"score":74.18,"params_version":"v1.0.0"}
 {"code":"ITMG","side":"beli","status":"direncanakan","date":"2025-11-03","for_date":"2025-11-04","lots":1,"stop":22000.0,"target":25075.0,"score":72.12,"params_version":"v1.0.0"}
 {"code":"AADI","side":"beli","status":"terisi","date":"2025-11-04","lots":3,"price":8375.0,"cost":2512500.0,"fee":3768.75,"stop":7683.27,"target":9608.45,"score":77.14,"params_version":"v1.0.0"}
-{"code":"ADRO","side":"beli","status":"terisi","date":"2025-11-04","lots":13,"price":1940.0,"cost":2522000.0,"fee":3783.0,"stop":1650.0,"target":2496.81,"score":74.23,"params_version":"v1.0.0"}
+{"code":"ADRO","side":"beli","status":"terisi","date":"2025-11-04","lots":13,"price":1940.0,"cost":2522000.0,"fee":3783.0,"stop":1650.0,"target":2496.81,"score":74.18,"params_version":"v1.0.0"}
 {"code":"ITMG","side":"beli","status":"terisi","date":"2025-11-04","lots":1,"price":23050.0,"cost":2305000.0,"fee":3457.5,"stop":22000.0,"target":25075.0,"score":72.12,"params_version":"v1.0.0"}
 {"code":"SMGR","side":"beli","status":"direncanakan","date":"2025-11-06","for_date":"2025-11-07","lots":7,"stop":2380.0,"target":3910.0,"score":74.26,"params_version":"v1.0.0"}
 {"code":"SMGR","side":"beli","status":"terisi","date":"2025-11-07","lots":7,"price":2900.0,"cost":2030000.0,"fee":3045.0,"stop":2380.0,"target":3910.0,"score":74.26,"params_version":"v1.0.0"}
@@ -37,12 +37,12 @@
 {"code":"UNVR","side":"beli","status":"terisi","date":"2025-12-22","lots":7,"price":2730.0,"cost":1911000.0,"fee":2866.5,"stop":2504.32,"target":3301.35,"score":79.54,"params_version":"v1.0.0"}
 {"code":"ANTM","side":"beli","status":"direncanakan","date":"2025-12-22","for_date":"2025-12-23","lots":9,"stop":2870.0,"target":3830.0,"score":70.17,"params_version":"v1.0.0"}
 {"code":"ANTM","side":"beli","status":"terisi","date":"2025-12-23","lots":6,"price":3250.0,"cost":1950000.0,"fee":2925.0,"stop":2870.0,"target":3830.0,"score":70.17,"params_version":"v1.0.0"}
-{"code":"ADRO","side":"beli","status":"direncanakan","date":"2025-12-29","for_date":"2025-12-30","lots":14,"stop":1765.0,"target":2305.0,"score":79.48,"params_version":"v1.0.0"}
+{"code":"ADRO","side":"beli","status":"direncanakan","date":"2025-12-29","for_date":"2025-12-30","lots":14,"stop":1765.0,"target":2305.0,"score":79.47,"params_version":"v1.0.0"}
 {"code":"BMRI","side":"beli","status":"direncanakan","date":"2025-12-29","for_date":"2025-12-30","lots":5,"stop":4790.0,"target":5645.0,"score":72.18,"params_version":"v1.0.0"}
-{"code":"ADRO","side":"beli","status":"terisi","date":"2025-12-30","lots":14,"price":1840.0,"cost":2576000.0,"fee":3864.0,"stop":1765.0,"target":2305.0,"score":79.48,"params_version":"v1.0.0"}
+{"code":"ADRO","side":"beli","status":"terisi","date":"2025-12-30","lots":14,"price":1840.0,"cost":2576000.0,"fee":3864.0,"stop":1765.0,"target":2305.0,"score":79.47,"params_version":"v1.0.0"}
 {"code":"BMRI","side":"beli","status":"terisi","date":"2025-12-30","lots":5,"price":5075.0,"cost":2537500.0,"fee":3806.25,"stop":4790.0,"target":5645.0,"score":72.18,"params_version":"v1.0.0"}
-{"code":"AKRA","side":"beli","status":"direncanakan","date":"2025-12-30","for_date":"2026-01-02","lots":22,"stop":1187.65,"target":1404.69,"score":72.0,"params_version":"v1.0.0"}
-{"code":"AKRA","side":"beli","status":"terisi","date":"2026-01-02","lots":22,"price":1270.0,"cost":2794000.0,"fee":4191.0,"stop":1187.65,"target":1404.69,"score":72.0,"params_version":"v1.0.0"}
+{"code":"AKRA","side":"beli","status":"direncanakan","date":"2025-12-30","for_date":"2026-01-02","lots":22,"stop":1187.65,"target":1404.69,"score":71.99,"params_version":"v1.0.0"}
+{"code":"AKRA","side":"beli","status":"terisi","date":"2026-01-02","lots":22,"price":1270.0,"cost":2794000.0,"fee":4191.0,"stop":1187.65,"target":1404.69,"score":71.99,"params_version":"v1.0.0"}
 {"code":"ASII","side":"beli","status":"direncanakan","date":"2026-01-07","for_date":"2026-01-08","lots":4,"stop":6350.0,"target":8058.7,"score":75.11,"params_version":"v1.0.0"}
 {"code":"ASII","side":"beli","status":"terisi","date":"2026-01-08","lots":3,"price":7025.0,"cost":2107500.0,"fee":3161.25,"stop":6350.0,"target":8058.7,"score":75.11,"params_version":"v1.0.0"}
 {"code":"MEDC","side":"beli","status":"direncanakan","date":"2026-01-08","for_date":"2026-01-09","lots":20,"stop":1215.0,"target":1712.14,"score":74.6,"params_version":"v1.0.0"}
